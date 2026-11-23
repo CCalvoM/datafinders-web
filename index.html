@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Data Finders</title>
+<meta name="description" content="Data Finders: el dato detrás de la noticia. Shorts de divulgación con datos verificados.">
+<style>
+  :root { --fondo: #0b0b0b; --texto: #f2f2f2; --suave: #a8a8a8; --amarillo: #FFE000; --naranja: #FF6B00; --borde: #262626; }
+  * { box-sizing: border-box; }
+  body { margin: 0; background: var(--fondo); color: var(--texto); font: 17px/1.6 system-ui, -apple-system, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 48px 16px 64px; }
+  .marca { display: inline-block; background: var(--amarillo); color: #000; font-weight: 800; letter-spacing: .02em; padding: 6px 14px; border-radius: 8px; font-size: 15px; }
+  h1 { font-size: clamp(30px, 6vw, 44px); line-height: 1.15; margin: 20px 0 12px; }
+  h1 em { color: var(--naranja); font-style: normal; }
+  h2 { font-size: 20px; margin: 40px 0 8px; }
+  p, li { color: var(--suave); }
+  strong { color: var(--texto); }
+  a { color: var(--amarillo); }
+  .canales { display: grid; gap: 12px; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); margin-top: 16px; }
+  .canal { border: 1px solid var(--borde); border-radius: 12px; padding: 16px; text-decoration: none; color: var(--texto); display: block; }
+  .canal span { display: block; color: var(--suave); font-size: 14px; }
+  hr { border: 0; border-top: 1px solid var(--borde); margin: 48px 0 24px; }
+  footer { font-size: 14px; color: var(--suave); }
+</style>
+</head>
+<body>
+<main>
+  <span class="marca">DATA FINDERS</span>
+  <h1>El dato detrás de <em>la noticia</em>.</h1>
+  <p>Data Finders publica vídeos cortos de divulgación: cada uno toma un tema de actualidad y lo reduce a una cifra o una comparación, siempre con su fuente primaria (organismos oficiales, estadísticas públicas, estudios científicos o la propia empresa). Sin opinión y sin presentador.</p>
+
+  <div class="canales">
+    <a class="canal" href="https://www.youtube.com/@data_finders_es">Data Finders ES<span>Canal en español · @data_finders_es</span></a>
+    <a class="canal" href="https://www.youtube.com/@data_finders_en">Data Finders<span>English channel · @data_finders_en</span></a>
+  </div>
+
+  <h2>Cómo se hacen</h2>
+  <p>Los vídeos se generan con una herramienta interna que maqueta gráficos y textos a partir de un guion. Antes de publicarse, cada cifra se comprueba contra su fuente y el texto se revisa. La herramienta usa los Servicios API de YouTube solo para subir los vídeos a nuestros propios canales y leer los comentarios públicos de esos vídeos. Detalles en la <a href="privacidad.html">política de privacidad</a>.</p>
+
+  <hr>
+  <section lang="en">
+    <h2>About (English)</h2>
+    <p><strong>Data Finders</strong> publishes short educational videos: each one takes a current news topic and reduces it to a single figure or comparison, always citing its primary source. The videos are produced with an in-house tool that uses the YouTube API Services only to upload videos to our own channels and to read public comments on those videos. See our <a href="privacidad.html">privacy policy</a>.</p>
+  </section>
+
+  <footer>
+    <p><a href="privacidad.html">Política de privacidad / Privacy policy</a></p>
+  </footer>
+</main>
+</body>
+</html>
